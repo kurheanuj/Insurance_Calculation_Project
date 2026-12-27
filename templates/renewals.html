@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"><title>Renewal Alerts</title>
+    <style>body { font-family: 'Segoe UI', sans-serif; background: #f8fafc; margin: 0; color: #334155; } header { background: white; padding: 15px 30px; border-bottom: 1px solid #e2e8f0; } .container { max-width: 800px; margin: 30px auto; background: white; padding: 30px; border-radius: 12px; }</style>
+</head>
+<body>
+    <header><h2><a href="/dashboard" style="text-decoration:none; color:inherit;">🛡️ AI Insurance Explainer</a> &gt; Renewals</h2></header>
+    <div class="container">
+        <h1>Upcoming Renewals Tracker</h1>
+        <ul>
+            {% for pol in policies %}
+                <li><strong>{{ pol.filename }}</strong> - Status: <span style="color: #166534; font-weight: bold;">Active (Renewal due in 11 months)</span></li>
+            {% else %}
+                <p>No active policies registered for tracking yet.</p>
+            {% endfor %}
+        </ul>
+    </div>
+</body>
+</html>

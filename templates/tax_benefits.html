@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"><title>Tax Benefits Calculator</title>
+    <style>body { font-family: 'Segoe UI', sans-serif; background: #f8fafc; margin: 0; color: #334155; } header { background: white; padding: 15px 30px; border-bottom: 1px solid #e2e8f0; } .container { max-width: 600px; margin: 40px auto; background: white; padding: 30px; border-radius: 12px; } input { width: 100%; padding: 10px; margin: 8px 0 15px 0; border: 1px solid #cbd5e1; border-radius: 6px; box-sizing: border-box; } button { background: #2563eb; color: white; border: none; padding: 10px 15px; border-radius: 6px; cursor: pointer; font-weight: bold; }</style>
+</head>
+<body>
+    <header><h2><a href="/dashboard" style="text-decoration:none; color:inherit;">🛡️ AI Insurance Explainer</a> &gt; Tax Benefits</h2></header>
+    <div class="container">
+        <h1>Section 80D Tax Exemption Calculator</h1>
+        <p>Calculate your tax savings on health insurance premiums under the Old/New Tax structures.</p>
+        <form method="POST">
+            <label>Self & Family Annual Premium (₹):</label>
+            <input type="number" name="self_premium" placeholder="e.g. 20000" required>
+            <label>Parents Annual Premium (₹):</label>
+            <input type="number" name="parents_premium" placeholder="e.g. 35000" required>
+            <button type="submit">Calculate Tax Savings</button>
+        </form>
+        {% if saved_tax is not none %}
+            <div style="margin-top: 20px; background: #dcfce7; padding: 15px; border-radius: 8px; color: #166534;">
+                <h3>Total Eligible Deduction: ₹{{ saved_tax }}</h3>
+            </div>
+        {% endif %}
+    </div>
+</body>
+</html>

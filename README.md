@@ -59,3 +59,18 @@ Anuj Kurhe
 
 ## License
 This project is created for educational purposes.
+
+
+## Project Screenshots
+
+### 1. Login Page
+![Login Page](screenshots/login.png)
+
+### 2. Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### 3. Insurance Explanation
+![Insurance Explanation](screenshots/Insurance_explanation.png)
+
+### 4. Claim Guidance
+![Claim Guidance](screenshots/Claimguidence.png)
